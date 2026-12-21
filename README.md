@@ -1,1 +1,1 @@
-Pipeline is no longer being actively developed. Please try [FeistyDB](https://github.com/feistydog/FeistyDB) instead; it contains all of Pipeline's functionality and more. 
+Pipeline is no longer being actively developed. Please try [FeistyDB](https://github.com/feistydog/FeistyDB) instead; it was the origin of Pipeline and contains additional features. 
